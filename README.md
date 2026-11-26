@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**fatima-faheem/fatima-faheem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Fatima Faheem 👋
 
-Here are some ideas to get you started:
+I'm building practical AI-powered applications with Python and Large Language Models (LLMs).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working With
+
+- Python
+- FastAPI
+- PostgreSQL
+- Gemini API
+- Pydantic
+- Git & GitHub
+
+## Featured Project
+
+### [Product API](https://github.com/fatima-faheem/product-app)
+
+An AI-powered product management backend built with FastAPI, PostgreSQL, and Gemini.
+
+## Currently Learning
+
+- LLM application development
+- AI integration with backend systems
+- Building reliable AI-powered applications
+
+## Connect With Me
+
+- **Email:** fatimafaheem788@gmail.com
+- **GitHub:** [fatima-faheem](https://github.com/fatima-faheem)
